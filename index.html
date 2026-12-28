@@ -1,28 +1,49 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alex (Zhengyu) Chen — Software Engineer</title><style>
-*{box-sizing:border-box;margin:0}body{font-family:"Helvetica Neue",-apple-system,"Segoe UI","Noto Sans",sans-serif;background:#fbfaf7;color:#1a1a18;line-height:1.75}
-.wrap{max-width:880px;margin:0 auto;padding:0 32px 90px}
-nav{display:flex;justify-content:space-between;padding:30px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8a8578}
-nav b{color:#1a1a18}
-.hero{padding:70px 0 60px;border-bottom:1px solid #e3ded2;display:grid;grid-template-columns:1fr 170px;gap:44px;align-items:start}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Helvetica Neue",-apple-system,"Segoe UI","Noto Sans",sans-serif;background:#fbfaf7;color:#1a1a18;font-size:clamp(16px,1.4vw,17px);line-height:1.7;overflow-x:hidden}
+img{max-width:100%}
+.wrap{max-width:920px;margin:0 auto;padding:0 clamp(20px,5vw,40px) clamp(56px,8vw,90px)}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;padding:26px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8a8578}
+nav b{color:#1a1a18;white-space:nowrap}
+nav div{white-space:nowrap}
+.hero{padding:clamp(36px,7vw,64px) 0 clamp(36px,6vw,56px);border-bottom:1px solid #e3ded2;display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:clamp(24px,5vw,44px);align-items:start}
 .kicker{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#b3541e;font-weight:600}
-h1{font-family:"Helvetica Neue",-apple-system,"Segoe UI","Noto Sans",sans-serif;font-weight:400;font-size:64px;line-height:1.08;margin:16px 0 10px}
+h1{font-weight:400;font-size:clamp(40px,7vw,56px);line-height:1.12;letter-spacing:-.01em;margin:14px 0 10px;overflow-wrap:break-word}
 h1 em{font-style:italic;color:#b3541e}
-.role{font-size:19px;color:#55524a}
-.lead{font-size:18px;color:#3d3a33;margin-top:26px;max-width:600px}
-.links{margin-top:28px;font-size:15px}.links a{color:#1a1a18;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b3541e;margin-right:26px}
+.role{font-size:clamp(17px,2.2vw,19px);color:#55524a;line-height:1.5}
+.lead{font-size:clamp(16px,2vw,18px);color:#3d3a33;margin-top:22px;max-width:620px;line-height:1.7}
+.links{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:15px}
+.links a{color:#1a1a18;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b3541e;overflow-wrap:anywhere}
 .avatar{width:170px;height:170px;border-radius:50%;object-fit:cover;filter:grayscale(15%)}
-h2{font-family:"Helvetica Neue",-apple-system,"Segoe UI","Noto Sans",sans-serif;font-weight:400;font-size:34px;margin:70px 0 8px}
-.rule{height:1px;background:#1a1a18;width:64px;margin-bottom:34px}
-.job{display:grid;grid-template-columns:170px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid #e9e4d8}
-.date{font-size:13.5px;color:#8a8578;letter-spacing:.06em;padding-top:5px}
-.job h3{font-size:20px;font-weight:600}.org{color:#b3541e;font-weight:600;font-size:15px}
-.job p,.job li{color:#4a4740}.job ul{margin:8px 0 0 18px}
-.skills{font-family:"Helvetica Neue",-apple-system,"Segoe UI","Noto Sans",sans-serif;font-size:21px;line-height:1.9;color:#2c2a25}
+h2{font-weight:400;font-size:clamp(26px,4vw,32px);line-height:1.25;margin:clamp(44px,7vw,64px) 0 8px}
+.rule{height:1px;background:#1a1a18;width:64px;margin-bottom:28px}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px 32px;padding:24px 0;border-bottom:1px solid #e9e4d8}
+.date{font-size:13px;color:#8a8578;letter-spacing:.06em;padding-top:6px;line-height:1.5}
+.job h3{font-size:clamp(20px,2.6vw,22px);font-weight:600;line-height:1.35}
+.org{color:#b3541e;font-weight:600;font-size:15px;margin:2px 0 6px}
+.job p,.job li{color:#4a4740}
+.job ul{margin:8px 0 0 18px}
+.job li{margin:4px 0}
+.skills{font-size:clamp(18px,2.6vw,20px);line-height:1.85;color:#2c2a25}
 .skills span{color:#b3541e}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}
-.small{color:#6b675c;font-size:15px}
-footer{margin-top:80px;padding-top:24px;border-top:1px solid #e3ded2;color:#8a8578;font-size:13px;letter-spacing:.08em}
-@media(max-width:700px){.hero,.job,.two{grid-template-columns:1fr}h1{font-size:42px}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.small{color:#6b675c;font-size:15px;line-height:1.65}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid #e3ded2;color:#8a8578;font-size:13px;letter-spacing:.08em;line-height:1.6}
+@media(max-width:700px){
+  nav{padding:20px 0;font-size:12px;letter-spacing:.1em}
+  .hero{grid-template-columns:1fr;gap:22px}
+  .avatar{order:-1;width:112px;height:112px}
+  .lead{margin-top:18px}
+  .job{grid-template-columns:1fr;gap:6px;padding:22px 0}
+  .date{padding-top:0}
+  .two{grid-template-columns:1fr}
+  .rule{margin-bottom:22px}
+}
+@media(max-width:380px){
+  nav div{white-space:normal}
+  h1{font-size:38px}
+}
 </style></head><body><div class="wrap">
 <nav><b>A. Chen</b><div>About &nbsp; Experience &nbsp; Skills &nbsp; Contact</div></nav>
 <section class="hero"><div>
