@@ -119,29 +119,6 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:4px;text-
   h1{font-size:38px}
 }
 
-/* Warm Minimal Plus (mockup 4) */
-:root{--acc:#b3541e;--line:#e7dfd0}
-body{background:linear-gradient(#fbfaf7,#f4efe4)}
-.wrap{max-width:980px;padding:0 clamp(20px,5vw,48px) 80px}
-nav{padding:28px 0;font-size:13px;letter-spacing:.16em}
-.hero{grid-template-columns:minmax(0,1fr) 220px;gap:48px;padding:56px 0;border-bottom:2px solid #1a1a18}
-.kicker{font-size:12px;letter-spacing:.28em;font-weight:700}
-h1{font-weight:550;font-size:clamp(44px,7vw,68px);line-height:1.05;letter-spacing:-.02em;margin:16px 0}
-h1 em{font-family:Georgia,serif;font-weight:400}
-.role{font-size:20px}
-.links{margin:18px 0}.links a{text-underline-offset:5px}
-.facts{font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-.lead{font-size:18px;line-height:1.7;margin-top:20px;max-width:62ch}
-.avatar{width:220px;height:220px;box-shadow:0 18px 44px #b3541e26,0 0 0 6px #fff}
-h2{font-size:34px;margin:64px 0 24px}
-.num{color:var(--acc);font-size:14px;vertical-align:super;letter-spacing:.2em;margin-right:10px;font-weight:600}
-.rule{display:none}
-.job{background:#ffffff88;border:1px solid var(--line);border-radius:16px;padding:26px;margin:14px 0;grid-template-columns:180px minmax(0,1fr);gap:32px}
-.skillgroup{background:#ffffff66;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:8px 0;grid-template-columns:180px 1fr;gap:32px}
-.earlier{padding:24px 6px;border-bottom:none}
-footer{margin-top:72px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
-@media(max-width:700px){.hero{grid-template-columns:1fr;gap:24px;padding:36px 0}.avatar{width:120px;height:120px}.job,.skillgroup{grid-template-columns:1fr;gap:6px;padding:22px}.wrap{padding-bottom:56px}h2{margin:48px 0 18px}}
-@media print{body{background:#fff}.job,.skillgroup{background:#fff;border:none;border-bottom:1px solid #ddd;border-radius:0;padding:14px 0;margin:0}.avatar{box-shadow:none}.hero{border-bottom:1px solid #999;padding:0 0 20px}.num{display:none}}
 
 /* Print: 2-page A4 résumé */
 @page{size:A4;margin:13mm}
@@ -187,7 +164,7 @@ footer{margin-top:72px;font-size:12px;letter-spacing:.18em;text-transform:upperc
 </header>
 <main>
 
-<section id="experience" aria-labelledby="experience-heading"><h2 id="experience-heading"><span class="num">01</span>Experience</h2><div class="rule"></div>
+<section id="experience" aria-labelledby="experience-heading"><h2 id="experience-heading">Experience</h2><div class="rule"></div>
 <div class="job"><div class="date">NOV 2024 — PRESENT</div><div><h3>Software Engineer</h3><div class="org">Macquarie Group, Sydney</div>
 <p>I support the CGM Futures Clearing system across business-as-usual operations, regulatory reporting, and interest and margin calculations, building and maintaining frontend and backend services. This includes the migration to CME SPAN 2 and ICE IRM 2, for which I have updated variation and initial margin calculations and worked with global teams to verify the results against exchange figures. My responsibilities extend from requirements and design through release and production support.</p></div></div>
 
@@ -203,7 +180,7 @@ footer{margin-top:72px;font-size:12px;letter-spacing:.18em;text-transform:upperc
 <p><span style="color:#6f6a5e">2019–2020 · </span>Programming and Robotics Teacher, Knewton Education — Python, Scratch and Arduino robotics.</p>
 <p><span style="color:#6f6a5e">2018 · </span>Mechatronics Engineering Intern, UNSW — wearable motion monitoring with 9DOF IMU sensor fusion in C++ and MATLAB.</p></div>
 </section>
-<section id="skills" aria-labelledby="skills-heading"><h2 id="skills-heading"><span class="num">02</span>Skills</h2><div class="rule"></div>
+<section id="skills" aria-labelledby="skills-heading"><h2 id="skills-heading">Skills</h2><div class="rule"></div>
 <div class="skillgroup"><b>Domain</b><div>Futures Clearing · Margin Calculations (CME SPAN 2, ICE IRM 2) · Regulatory Reporting</div></div>
 <div class="skillgroup"><b>Frontend</b><div>React.js · TypeScript · Vue.js</div></div>
 <div class="skillgroup"><b>Backend</b><div>Node.js · Java · Spring Boot · Python · C++</div></div>
@@ -212,17 +189,17 @@ footer{margin-top:72px;font-size:12px;letter-spacing:.18em;text-transform:upperc
 
 </section>
 <section aria-label="Education and certifications"><div class="two">
-<div><h2 id="education-heading"><span class="num">03</span>Education</h2><div class="rule"></div>
+<div><h2 id="education-heading">Education</h2><div class="rule"></div>
 <p><b>University of New South Wales</b><br><span class="small">Bachelor of Engineering (Honours), Mechatronics, Robotics &amp; Automation Engineering, 2016 – 2020</span></p></div>
-<div><h2 id="certifications-heading"><span class="num">04</span>Certifications</h2><div class="rule"></div>
+<div><h2 id="certifications-heading">Certifications</h2><div class="rule"></div>
 <p class="small"><b>AWS Certified Solutions Architect – Associate</b> (2025–2028)<br><span style="color:#6f6a5e">Also: Microsoft Azure Fundamentals (2024) · Google IT Support Professional (2023)</span></p></div>
 </div></section>
 
-<section aria-labelledby="interests-heading"><h2 id="interests-heading"><span class="num">05</span>Interests</h2><div class="rule"></div>
+<section aria-labelledby="interests-heading"><h2 id="interests-heading">Interests</h2><div class="rule"></div>
 <p class="lead" style="margin-top:0">Road trips to new places, fishing, and tinkering with home automation and robotics. Also: personal finance.</p>
 </section>
 </main>
-<section id="contact" aria-labelledby="contact-heading"><h2 id="contact-heading"><span class="num">06</span>Contact</h2><div class="rule"></div>
+<section id="contact" aria-labelledby="contact-heading"><h2 id="contact-heading">Contact</h2><div class="rule"></div>
 <div class="links"><a href="https://www.linkedin.com/in/zhengyu-chen/"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px;margin-right:6px" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.09h4.56V23H.22zM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34z"/></svg>LinkedIn</a><a href="mailto:zhengyu.chen@hotmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;margin-right:6px" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>zhengyu.chen@hotmail.com</a></div></section>
 <footer>ALEX (ZHENGYU) CHEN — SYDNEY, AUSTRALIA · <a href="#about">Back to top</a></footer>
 </div></body></html>
