@@ -121,40 +121,44 @@ footer a{color:inherit;text-decoration:underline;text-underline-offset:4px;text-
 
 
 /* Print: 2-page A4 résumé */
-@page{size:A4;margin:13mm}
+@page{size:A4;margin:10mm}
 @media print{
  html,body{background:#fff!important;color:#111!important;width:auto!important;min-width:0!important;overflow:visible!important}
- body{font-size:11.5pt;line-height:1.45}
+ body{font-size:10pt;line-height:1.35}
  .wrap{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
  nav,footer,section[aria-labelledby="interests-heading"],section#contact,.num,.rule{display:none!important}
  /* iOS Safari prints at phone layout width and keeps the mobile
     .avatar{order:-1}; a grid hero then puts the avatar in the 1fr
     column and squeezes all hero text into the 84px column.
     Block + float avoids grid/order entirely. */
- .hero{display:block!important;position:relative;width:100%!important;padding:0 0 14px;border-bottom:1.5px solid #111}
+ .hero{display:block!important;position:relative;width:100%!important;padding:0 0 8px;border-bottom:1.5px solid #111}
  .hero>div{min-width:0!important}
- .kicker,h1,.role{padding-right:100px}
- .avatar{position:absolute;top:0;right:0;width:84px!important;height:84px!important;margin:0;order:0!important;box-shadow:none;filter:none}
- .kicker{font-size:9pt;color:#8a3d12}
- h1{font-size:30pt!important;margin:6px 0 4px;line-height:1.05;overflow-wrap:normal!important;word-break:normal!important;hyphens:none;text-wrap:wrap}
+ .kicker,h1,.role{padding-right:84px}
+ .avatar{position:absolute;top:0;right:0;width:72px!important;height:72px!important;margin:0;order:0!important;box-shadow:none;filter:none}
+ .kicker{font-size:8.5pt;color:#8a3d12}
+ h1{font-size:26pt!important;margin:4px 0 3px;line-height:1.05;overflow-wrap:normal!important;word-break:normal!important;hyphens:none;text-wrap:wrap}
  h1 em{color:#8a3d12}
- .role{font-size:13pt;color:#222}
- .links{margin:6px 0;font-size:11pt}
+ .role{font-size:11.5pt;color:#222}
+ .links{margin:4px 0;font-size:10pt;gap:4px 18px}
  .links a{color:#111;text-decoration:none}
  .links a[href*="linkedin.com"]::after{content:" — linkedin.com/in/zhengyu-chen";font-weight:400}
- .facts{font-size:9pt;color:#333}
- .lead{font-size:11.5pt!important;line-height:1.5;margin-top:10px;max-width:none;color:#222}
- h2{font-size:17pt!important;margin:20px 0 8px!important;break-after:avoid;page-break-after:avoid}
- .job,.skillgroup,.earlier{break-inside:avoid;page-break-inside:avoid;background:#fff!important;border:none!important;border-bottom:1px solid #bbb!important;border-radius:0!important;padding:10px 0!important;margin:0!important}
+ .facts{font-size:8.5pt;color:#333}
+ .lead{font-size:10.5pt!important;line-height:1.4;margin-top:7px;max-width:none;color:#222}
+ h2{font-size:15pt!important;margin:14px 0 5px!important;break-after:avoid;page-break-after:avoid}
+ .job,.skillgroup,.earlier{break-inside:avoid;page-break-inside:avoid;background:#fff!important;border:none!important;border-bottom:1px solid #bbb!important;border-radius:0!important;padding:7px 0!important;margin:0!important}
  .job{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;width:100%}
  .job>div,.skillgroup>div{min-width:0}
- .skillgroup{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:7px 0!important;width:100%}
- .date{font-size:9pt;color:#333;padding-top:3px}
- .job h3{font-size:13pt}
- .org{color:#8a3d12;font-size:10.5pt}
- .job p,.earlier p,.small{color:#222;font-size:11pt;line-height:1.5}
- .earlier{padding:10px 0!important}
- .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;width:100%}
+ .skillgroup{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:5px 0!important;width:100%}
+ .date{font-size:8.5pt;color:#333;padding-top:2px;line-height:1.35}
+ .job h3{font-size:12pt;line-height:1.3}
+ .org{color:#8a3d12;font-size:10pt;margin:1px 0 3px}
+ .job p,.earlier p,.small{color:#222;font-size:10pt;line-height:1.4}
+ .earlier p{margin:3px 0}
+ .earlier h3{font-size:11pt!important;margin:0 0 4px!important}
+ .skillgroup b{font-size:9pt;padding-top:2px}
+ .skillgroup div{font-size:10pt;line-height:1.35}
+ .earlier{padding:7px 0!important}
+ .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;width:100%}
  .links a{overflow-wrap:normal}
  .lead,.job p{max-width:none}
  a{color:#111}
